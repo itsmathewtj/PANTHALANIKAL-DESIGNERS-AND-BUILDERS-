@@ -6,6 +6,11 @@
 }
 
 
+.owl-dots {
+    display: none !important; /* Ensures dots are hidden if any remain */
+  }
+  
+
 /* Fixed on Right Side */
 .social-icons {
     position: fixed;

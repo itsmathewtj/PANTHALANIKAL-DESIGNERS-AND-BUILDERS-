@@ -82,3 +82,14 @@
     
 })(jQuery);
 
+$('.header-carousel').owlCarousel({
+    items: 1,
+    loop: true,
+    autoplay: true,
+    autoplayTimeout: 4000,
+    smartSpeed: 1000,
+    dots: false,  // ❌ hides the right-side image thumbnails
+    nav: true,    // ✅ keeps navigation arrows
+    navText: ['<i class="bi bi-chevron-left"></i>', '<i class="bi bi-chevron-right"></i>']
+  });
+  
